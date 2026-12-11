@@ -1,0 +1,81 @@
+/* =====================================
+   ANIMATIONS PROFESSIONNELLES
+===================================== */
+
+/* Apparition progressive */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Animation du profil */
+
+.profile-placeholder {
+    animation: floating 4s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* Animation du logo */
+
+.logo span {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px #3985ff;
+    }
+
+    to {
+        text-shadow: 0 0 15px #3985ff;
+    }
+}
+
+/* Animation des boutons */
+
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+/* Animation des cartes */
+
+.skill-card {
+    transition: all 0.35s ease;
+}
+
+.skill-card:hover {
+    box-shadow: 0 12px 35px rgba(57, 133, 255, 0.15);
+}
+
+/* Accessibilité */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
