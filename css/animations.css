@@ -17,7 +17,7 @@
 
 /* Animation du profil */
 
-.profile-placeholder {
+.profile-container {
     animation: floating 4s ease-in-out infinite;
 }
 

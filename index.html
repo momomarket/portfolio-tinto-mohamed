@@ -14,6 +14,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
 </head>
 
 <body>
@@ -24,7 +26,8 @@
 
             <a href="#accueil" class="logo">TM<span>.</span></a>
 
-            <nav class="navigation">
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+            <nav class="navigation" id="navLinks">
                 <a href="#accueil">Accueil</a>
                 <a href="#apropos">À propos</a>
                 <a href="#competences">Compétences</a>
@@ -76,7 +79,7 @@
 
                 <div class="profile-container">
                     <img
-                        src="assets/images/profile.jpeg"
+                        src="assets/profile.jpeg"
                         alt="Photo de Tinto Mohamed"
                         class="profile-image"
                     >
@@ -95,23 +98,12 @@
                 <h2 class="section-title">À propos de moi</h2>
 
                 <div class="about-content">
-                    <p class="about-description">
-                        Je suis Tinto Mohamed, entrepreneur et informaticien
-                        en formation, actuellement en BTS 2 Informatique.
-                    </p>
-
-                    <p class="about-description">
-                        Je m'intéresse particulièrement au développement
-                        web, à la conception d'applications et aux solutions
-                        technologiques.
-                    </p>
-
-                    <p class="about-description">
-                        Mon ambition est de développer mes compétences
-                        et de participer à la création de solutions
-                        numériques innovantes.
-                    </p>
-                </div>
+    <p class="about-description">
+        <span>Je suis Tinto Mohamed, entrepreneur et informaticien en formation, actuellement en BTS 2 Informatique.</span>
+        <span>Je m’intéresse au développement web, à la conception d’applications et aux solutions technologiques.</span>
+        <span>Mon ambition est de développer mes compétences et de créer des solutions numériques innovantes.</span>
+    </p>
+</div>
 
             </div>
         </section>
@@ -264,9 +256,9 @@
 
                         <h3>Téléphone</h3>
 
-                        <p>+225 07 11 66 08 88</p>
-
-                        <p>+225 05 05 18 60 71</p>
+                        <a class="contact-phone" href="tel:+2250711660888">+225 07 11 66 08 88</a>
+                        <a class="contact-phone" href="tel:+2250505186071">+225 05 05 18 60 71</a>
+                        
 
                     </div>
 
@@ -282,7 +274,10 @@
                 </div>
 
 
-                <div class="contact-footer">
+                <div class="whatsapp-container">
+    <a class="whatsapp-link" href="https://wa.me/2250505186071?text=Bonjour%20Tinto%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio." target="_blank" rel="noopener noreferrer">Me contacter sur WhatsApp</a>
+</div>
+<div class="contact-footer">
                     <p>
                         Ouvert aux opportunités professionnelles, aux projets
                         informatiques et aux collaborations enrichissantes.
@@ -311,5 +306,7 @@
     </footer>
 
 
+    <script src="js/main.js" defer></script>
+    <script src="js/animations.js" defer></script>
 </body>
 </html>

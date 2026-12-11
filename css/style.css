@@ -1,4 +1,4 @@
-﻿/* =========================================
+/* =========================================
    CONFIGURATION GÃ‰NÃ‰RALE
 ========================================= */
 
@@ -881,5 +881,88 @@ a {
     align-items: center;
     border-radius: 17px;
     background: rgba(57, 133, 255, 0.12);
+}
+
+
+
+/* =====================================
+   LIENS TELEPHONE ET WHATSAPP
+===================================== */
+
+.contact-card .contact-phone {
+    display: block;
+    margin: 8px 0;
+    color: var(--text);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-card .contact-phone:hover {
+    color: var(--primary-light);
+}
+
+.contact-card .whatsapp-link {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 11px 17px;
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    color: #ffffff;
+    background: var(--primary);
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.contact-card .whatsapp-link:hover {
+    transform: translateY(-3px);
+    background: var(--primary-light);
+}
+/* ALIGNEMENT PROFESSIONNEL - A PROPOS */
+.about-content {
+    width: 100%;
+    max-width: 1000px;
+    margin: 25px auto 0;
+    text-align: center;
+}
+
+.about-description {
+    margin: 0 auto;
+    line-height: 2;
+    font-size: 16px;
+    text-align: center;
+}
+
+.about-description span {
+    display: block;
+}
+
+
+/* BOUTON WHATSAPP SOUS LES CARTES DE CONTACT */
+.whatsapp-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 35px auto 25px;
+}
+
+.whatsapp-container .whatsapp-link {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 30px;
+    border-radius: 50px;
+    background: #25D366;
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.whatsapp-container .whatsapp-link:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(37, 211, 102, 0.30);
 }
 
